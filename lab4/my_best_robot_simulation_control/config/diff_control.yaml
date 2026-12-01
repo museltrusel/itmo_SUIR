@@ -1,0 +1,19 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 60
+    use_sim_time: true
+    velocity_controller:
+      type: forward_command_controller/ForwardCommandController
+
+velocity_controller:
+  ros__parameters:
+    joints:
+      - wheel_left_joint
+      - wheel_right_joint
+    interface_name: velocity
+
+cmd_vel_to_wheels:
+  ros__parameters:
+    use_sim_time: true
+    wheel_radius: 0.12
+    wheel_separation: 0.21
